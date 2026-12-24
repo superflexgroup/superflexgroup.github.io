@@ -1,3 +1,3 @@
 # Superflex Group website previews
 
-Thirty sample websites published with GitHub Pages. Each company has its own folder and self-contained index.html.
+Forty-four sample websites published with GitHub Pages. Each company has its own folder. The sample content is illustrative.
