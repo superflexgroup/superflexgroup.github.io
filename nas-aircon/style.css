@@ -1,0 +1,199 @@
+*{box-sizing:border-box}
+:root{scroll-behavior:smooth}
+body{--ink:#1f211f;--paper:#faf9f5;--accent:#ff742d;--btn:#181b1a;--tint:#ebeae4;--radius:0px;--h:86px;--line:color-mix(in srgb,currentColor 20%,transparent);font:16px/1.55 "Segoe UI",Arial,sans-serif;margin:0;color:var(--ink);background:var(--paper)}
+.respond{--ink:#0a2754;--accent:#065cde;--btn:white;--paper:white;--tint:#edf6ff;--radius:32px}
+.roper{--ink:#fbfaf5;--paper:#101212;--accent:#ffd330;--btn:#12130f;--tint:#1b1d1d;--radius:6px}
+.cresta{--ink:#132b49;--accent:#c63228;--btn:white;--paper:#fff;--tint:#edf2f6;--radius:4px}
+.russell{--ink:#284635;--accent:#304f3c;--btn:#fcf8ec;--paper:#faf7ef;--tint:#e8ede2;--radius:40px}
+.wrap{width:min(87%,1390px);margin:auto}
+a,button,select{font:inherit;color:inherit;cursor:pointer}
+a,button{border:0;padding:0;background:none;text-decoration:none;font-weight:600;transition:.2s}
+button:hover,a:hover{opacity:.8}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,.logo{letter-spacing:-.052em;line-height:1.02}
+p{font-size:clamp(16px,1.25vw,20px);line-height:1.58;text-wrap:pretty}
+.bar,.logo,.cta,.actions,.actions a,nav,.choices,.choices button,.gallery,.palette,#chips,footer .wrap,.chips{display:flex;align-items:center}
+.bar,.choices,.choices button,footer .wrap{justify-content:space-between}
+header{position:relative;z-index:3;background:var(--paper)}
+.bar{height:var(--h)}
+.logo{gap:10px;font-size:29px;font-weight:800;letter-spacing:-1px;flex-shrink:0}
+.logo small{margin-top:5px;font:700 10px/1.05 "Segoe UI",sans-serif;letter-spacing:2px;text-transform:uppercase;display:block}
+.mark{width:45px;height:45px;color:var(--accent)}
+nav{gap:clamp(24px,3vw,54px);font-size:15px}
+nav a:hover{text-decoration:underline;text-underline-offset:7px}
+#menu{display:none}
+.arrow{width:21px;height:21px;flex:none}
+.cta{min-height:52px;gap:20px;justify-content:center;padding:0 24px;background:var(--accent);color:var(--btn);border-radius:var(--radius);font-weight:650;white-space:nowrap;width:fit-content}
+.cta:hover{transform:translateY(-2px);opacity:1;box-shadow:0 4px 18px #1112;filter:brightness(1.08)}
+.cta .arrow{transform:rotate(-45deg)}
+.bar .cta{min-height:46px;font-size:15px}
+.hero{position:relative;isolation:isolate;overflow:hidden}
+.intro{position:relative;display:flex;align-items:center;min-height:clamp(530px,45vw,785px);padding-block:64px}
+.copy{width:52%}
+.picture{position:absolute;inset:0 0 0 50%;z-index:-1;overflow:hidden}
+.label{display:flex;align-items:center;gap:12px;font:700 12px/1.5 "Segoe UI",Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase}
+.label:before{content:'';display:block;width:30px;height:3px;background:var(--accent)}
+h1{font-size:clamp(58px,6.45vw,112px);margin:24px 0}
+em{font-style:normal;color:var(--accent)}
+.copy p{max-width:26em;width:90%}
+.actions{margin-top:34px;gap:30px}.actions a{gap:10px;font-size:15px}.actions a svg{transform:rotate(90deg);width:17px}
+.choices button{width:33.333%;padding:34px 2.8vw;border-right:1px solid var(--line);font-size:clamp(19px,1.65vw,28px);letter-spacing:-.035em;gap:14px}
+.choices span,.steps b{font:600 13px/1.4 Consolas,monospace;letter-spacing:1px}
+.choices button:first-child{padding-left:0}.choices button:last-child{border:none;padding-right:0}
+.choices .arrow{margin-left:auto;transform:rotate(-45deg)}
+.choices button:hover .arrow{transform:rotate(0)}
+.strip{border-bottom:1px solid var(--line)}
+.pam header{position:absolute;width:100%;background:transparent;color:white}
+.pam .bar{border-bottom:1px solid #fff6}
+.pam .logo small{letter-spacing:2.6px}.pam .logo{font-size:32px}
+.pam .intro{padding-top:145px;min-height:clamp(630px,53vw,900px);padding-bottom:100px}
+.pam .hero{color:white;background:#171717}
+.pam .picture,.roper .picture{inset:0}
+.pam .picture img{object-position:62% 50%}
+.pam .picture:after,.roper .picture:after{position:absolute;inset:0;content:'';background:linear-gradient(90deg,#0b100eeb,transparent 80%),linear-gradient(0deg,#0005,transparent 30%,transparent 70%,#0006)}
+.pam h1{font-size:clamp(72px,7.7vw,132px);font-weight:700;line-height:.97}
+.gallery,.dimmer,.tag,.palette{position:absolute;right:0;bottom:38px}
+.gallery,.dimmer{border:1px solid #fff6;backdrop-filter:blur(15px);background:#15161380;color:white}
+.gallery{font-size:14px;gap:12px}.gallery span{min-width:162px;text-align:center;white-space:pre}
+.gallery button{width:51px;height:51px;display:grid;place-items:center}.gallery button:hover{color:var(--accent)}#prev{transform:rotate(180deg)}
+.respond .logo{font-size:28px}.respond .logo small{letter-spacing:1px;font-size:9px}
+.respond .hero{background:var(--tint)}
+.respond .picture{inset:7% 6.5% 7% 52%;border-radius:28px 100px 28px 28px}
+.respond .picture img{object-position:62% center}
+.respond h1{font-size:clamp(56px,6.2vw,108px)}
+.respond .label{color:#0654bc}
+.tag{right:4%;bottom:12%;background:white;border-radius:25px;padding:13px 20px;font-weight:600;font-size:14px;box-shadow:0 4px 22px #02183822}
+.tag:before{content:'';display:inline-block;background:#0d66df;width:10px;height:10px;border-radius:50%;margin-right:10px}
+.respond .choices span{padding:8px 10px;background:var(--tint);color:var(--accent);border-radius:12px}
+.roper .logo{font-style:italic;letter-spacing:1px}.roper .logo small{font-size:8px;letter-spacing:1.5px}
+.roper .label,.roper .choices span{color:var(--accent)}
+.roper .hero{background:#080909}
+.roper h1{font-size:clamp(62px,7vw,118px);font-weight:750;line-height:.97}
+.roper .picture img{object-position:70% 50%}
+.roper .picture:after{background:linear-gradient(90deg,#080909f5 0%,#080909b5 29%,transparent 72%)}
+.dimmer{display:grid;grid-template-columns:1fr auto;width:249px;padding:17px 22px;gap:11px;border-radius:14px;font-weight:600;font-size:14px}
+.dimmer output{color:var(--accent)}input{grid-column:1/-1;width:100%;cursor:pointer;accent-color:var(--accent);margin:0}
+.cresta .hero{background:var(--ink);color:white}
+.cresta .picture{left:46%;clip-path:polygon(19% 0,100% 0,100% 100%,0 100%)}
+.cresta .picture img{object-position:74% center}
+.cresta h1{font-weight:750;line-height:1.02}
+.cresta .hero em{color:white;text-decoration:underline solid #f95841 .065em;text-underline-offset:.1em}
+.cresta .copy p{max-width:23em}.cresta .cta{text-transform:uppercase;letter-spacing:.06em;font-size:14px}
+.cresta .logo small{letter-spacing:3px}.cresta .mark{width:53px;height:53px}
+.cresta .choices .arrow,.cresta .choices span{color:var(--accent)}
+.russell .bar{height:98px;border-bottom:1px solid #31463542}
+.russell .logo,.russell h1,.russell h2,.russell h3,.russell .choices button{font-family:Georgia,serif;font-weight:400}
+.russell .logo{font-size:25px}.russell .logo small{letter-spacing:3px;font-size:9px}
+.russell .mark{display:none}
+.russell .picture{inset:7% 6.5% 6% 49%;border-radius:49% 49% 0 0/30% 30% 0 0;box-shadow:10px 11px 0 var(--paint,#8a9274);transition:.32s}
+.russell .picture img{object-position:65% 50%}
+.russell .copy{width:49%}.russell h1{font-size:clamp(53px,5.95vw,110px);line-height:1.06}.russell em{font-style:italic}
+.russell .label{font-size:11px;letter-spacing:.16em}.russell .label:before{height:1px}
+.palette{background:#fffcf5;right:3%;bottom:11%;padding:14px 21px;gap:18px;border-radius:3px;box-shadow:0 8px 24px #10181021}
+#chips{gap:10px}#chips button{background:var(--swatch);width:29px;height:29px;border-radius:50%}
+#chips button[aria-pressed=true]{outline:1px solid currentColor;outline-offset:3px}#shade{min-width:75px;font:italic 14px Georgia}
+.russell .hero{background:color-mix(in srgb,var(--paint,#faf7ef) 12%,var(--paper));transition:background .4s}
+.russell .strip{border-top:1px solid var(--line)}
+.section{padding-block:clamp(62px,6.9vw,120px)}
+h2{font-size:clamp(40px,4.2vw,74px);margin:16px 0 45px}
+h3{font-size:clamp(24px,2.1vw,38px);line-height:1.16;margin:20px 0 14px}
+.detail,#faq{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6vw}
+.frame{height:clamp(360px,30vw,530px);overflow:hidden;border-radius:min(var(--radius),18px)}
+.frame img{object-position:65% 55%}
+.chips{gap:8px;flex-wrap:wrap}
+.chips button{border:1px solid var(--line);padding:9px 13px;font-size:14px;border-radius:var(--radius)}
+.chips [aria-pressed=true]{color:var(--paper);background:var(--ink)}.chips svg,.chips span{display:none}
+#story{margin:30px 0}
+#process{background:var(--tint)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:5vw}
+.steps b{font-size:16px;display:block;border-bottom:1px solid var(--line);padding-bottom:14px}
+#faq{grid-template-columns:2fr 3fr;align-items:start}
+details{border-bottom:1px solid var(--line)}
+details p{padding-bottom:24px}
+summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;font-weight:600;font-size:19px;line-height:1.35;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';font-size:24px}details[open] summary:after{content:'−'}
+footer{padding-block:50px 25px;background:var(--tint)}
+.fine{font-size:13px;gap:28px;margin-top:38px;padding-top:24px;border-top:1px solid var(--line)}.fine a{white-space:nowrap}
+dialog{border:none;color:var(--ink);background:var(--paper);padding:38px;max-width:min(93vw,485px);width:100%;max-height:92dvh;border-radius:min(var(--radius),18px)}
+dialog::backdrop{background:#061616ac;backdrop-filter:blur(5px)}
+body:has(dialog[open]){overflow:hidden}
+dialog h2{font-size:36px;margin-bottom:24px}
+dialog label,select{display:block;font-weight:600}
+select{font-weight:400;margin:6px 0 16px;padding:11px;border:1px solid var(--line);background:var(--paper);width:100%;border-radius:4px}
+#close{position:absolute;right:12px;top:8px;font-size:28px;width:44px}
+dialog .cta{display:inline-flex;margin:10px 14px 16px 0}
+.note{font-size:14px}#result{background:var(--tint);padding:18px;margin-bottom:18px}
+@media(max-width:1050px){
+.wrap{width:90%}.cta{padding:0 17px;gap:10px;font-size:15px}.actions{gap:17px}
+nav{gap:18px;font-size:14px}.actions a{font-size:14px}
+.russell .picture,.respond .picture{right:5%}
+.cresta .copy p{width:81%}
+}
+@media(max-width:920px){
+#menu{display:grid;gap:6px;padding:13px 4px 13px 14px}#menu span{height:2px;width:22px;background:currentColor}
+.bar .cta{margin-left:auto}
+nav{display:none}nav.open{position:absolute;top:100%;left:0;right:0;display:grid;padding:24px 5%;background:var(--paper);color:var(--ink);box-shadow:0 12px 14px #0001}
+.choices button{gap:9px;font-size:18px;padding-inline:14px}
+.copy .actions{align-items:start;flex-direction:column}.copy .actions a{padding:4px 0}
+.russell h1{font-size:6.1vw}.respond h1,.cresta h1{font-size:6.4vw}
+.pam h1{font-size:8vw}.roper h1{font-size:7.4vw}
+.detail,#faq{gap:4vw}.frame{height:390px}
+}
+@media(max-width:720px){
+body{--h:72px}
+.bar,.russell .bar{height:72px}
+.logo,.respond .logo,.pam .logo,.roper .logo,.cresta .logo{font-size:21px;gap:6px;letter-spacing:-.5px}
+.russell .logo{font-size:19px}.mark,.cresta .mark{width:34px;height:34px}
+.logo small,.respond .logo small,.roper .logo small,.cresta .logo small,.pam .logo small,.russell .logo small{font-size:7px;letter-spacing:1px}
+.bar .cta,.cresta .bar .cta{font-size:12px;min-height:38px;letter-spacing:0;text-transform:none;padding:0 12px}
+.bar .cta svg{display:none}
+.hero .intro,.pam .intro{padding:0;min-height:0;position:static}
+.hero .copy,.russell .copy{width:100%;padding:35px 0}
+.copy p,.cresta .copy p{width:100%;max-width:32em;font-size:16px}
+.copy .actions{flex-direction:row;gap:18px;align-items:center;margin-top:23px;flex-wrap:wrap}
+.actions a{gap:6px;font-size:13px}
+.cta,.cresta .cta{font-size:14px;min-height:47px;padding:0 15px;letter-spacing:0;text-transform:none}
+.label,.russell .label{font-size:10px;letter-spacing:.11em}
+.hero .copy h1{font-size:clamp(45px,12.5vw,68px);margin:18px 0}
+.pam .hero h1,.roper .hero h1{font-size:clamp(56px,14vw,77px)}
+.pam .hero .copy{padding:210px 0 107px}.pam .hero .picture:after{background:linear-gradient(#000b,transparent 18%,#10131040 30%,#101310ef 65%,#101310)}
+.pam .picture img{height:69%;object-position:62% center}
+.gallery,.dimmer{right:5%;left:5%;bottom:24px;width:90%}
+.gallery{justify-content:space-between}.gallery button{height:43px}
+.roper .picture img{height:61%;object-position:73% center}
+.roper .hero .copy{padding:205px 0 140px}
+.roper .hero .picture:after{background:linear-gradient(transparent 14%,#10121273 28%,#101212 60%)}
+.respond .hero,.russell .hero{display:flex;flex-direction:column-reverse;padding-bottom:28px}
+.respond .picture,.russell .picture{position:relative;inset:auto;width:90%;margin:auto;height:clamp(210px,53vw,300px);border-radius:16px 55px 16px 16px}
+.russell .picture{border-radius:45% 45% 0 0/40% 40% 0 0;box-shadow:6px 7px 0 var(--paint,#8a9274)}
+.russell .strip{margin-top:8px}
+.palette,.tag{bottom:44px;right:9%;padding:10px 15px}.tag{font-size:12px}
+.russell .actions a{display:none}
+.cresta .picture{position:relative;inset:auto;clip-path:polygon(0 0,100% 0,100% 81%,0 100%);height:clamp(192px,49vw,300px)}
+.cresta .copy{padding:23px 0 38px}
+.choices,.steps,.detail,#faq{display:grid;grid-template-columns:1fr;gap:0}
+.choices button,.choices button:first-child,.choices button:last-child{width:100%;padding:18px 0;gap:20px;border:0;font-size:20px}
+.choices button+button{border-top:1px solid var(--line)!important}
+.section{padding-block:48px}h2{font-size:37px;margin:14px 0 26px}.detail,.steps{gap:26px}.frame{height:260px}
+.chips button{font-size:13px;padding:9px 11px}#story{margin:18px 0 24px}
+summary{font-size:17px}footer .wrap{flex-direction:column;align-items:start;gap:22px}
+dialog{padding:30px 22px}
+}
+@media(max-width:375px){.bar .cta{display:none}#menu{padding:12px}.actions a{font-size:12px}.copy .actions{gap:12px}.actions .cta{font-size:13px;padding:0 12px}.actions a svg{display:none}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
+
+body.respond{--ink:#005f88;--accent:#005f88;--tint:#eaf5fa;}.respond .label{color:inherit}.respond .logo small{letter-spacing:1px} .picture img{object-position:50% 50%!important}@media(min-width:721px){.respond .picture{border-radius:40% 40% 0 0/26% 26% 0 0}.respond h1{font-size:clamp(46px,5.7vw,106px)}}.tag:before{background:var(--accent)}.respond .logo small{font-size:9px}@media(max-width:720px){.hero .copy h1{font-size:clamp(40px,11.2vw,65px)}}@media(max-width:720px){.logo small,.respond .logo small,.cresta .logo small{letter-spacing:.7px;font-size:7px}.bar .cta{padding:0 10px}.copy .actions{gap:15px}}
+section.sf-promo{display:block;clear:both;padding:64px 24px;background:#102d31;color:#fff;text-align:left}
+.sf-promo-inner{width:min(1120px,100%);margin:0 auto}
+.sf-promo-label{display:block;color:#a8e2ce;font:700 11px/1.3 Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;margin-bottom:18px}
+section.sf-promo h2{color:#fff;font:700 clamp(32px,5vw,58px)/1.08 Arial,sans-serif;letter-spacing:-.04em;max-width:760px;margin:0 0 20px}
+section.sf-promo p{color:#d9ebe6;font:400 clamp(16px,2vw,20px)/1.55 Arial,sans-serif;max-width:700px;margin:0 0 28px}
+section.sf-promo a.sf-promo-call{display:inline-block;max-width:100%;white-space:nowrap;padding:14px 20px;border-radius:4px;background:#d8f2df;color:#123139;text-decoration:none;font:700 15px/1.3 Arial,sans-serif}
+.sf-promo-web{display:inline-block;margin:0 0 0 20px;color:#d9ebe6;font:700 15px/1.5 Arial,sans-serif;text-underline-offset:4px}
+.sf-promo-credit{display:block;color:#b4cec6;font:400 11px/1.5 Arial,sans-serif;margin-top:24px}
+@media(max-width:600px){section.sf-promo{padding:48px 20px}}
+@media(max-width:600px){.sf-promo-web{display:block;width:max-content;margin:18px 0 0}}
+@media(max-width:420px){section.sf-promo a.sf-promo-call{font-size:12px;padding:12px 14px}}
+@media(max-width:360px){section.sf-promo a.sf-promo-call{white-space:normal;text-align:center}}
