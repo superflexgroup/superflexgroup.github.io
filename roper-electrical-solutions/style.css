@@ -196,3 +196,7 @@ section.sf-promo a.sf-promo-call{display:inline-block;max-width:100%;white-space
 @media(max-width:600px){.sf-promo-web{display:block;width:max-content;margin:18px 0 0}}
 @media(max-width:420px){section.sf-promo a.sf-promo-call{font-size:12px;padding:12px 14px}}
 @media(max-width:360px){section.sf-promo a.sf-promo-call{white-space:normal;text-align:center}}
+
+/* Superflex Group contact footer */
+section.sf-promo .sf-promo-contact{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+section.sf-promo .sf-promo-contact :is(.sf-promo-email,.sf-promo-web){display:inline-block;width:auto;max-width:100%;margin:0;color:#d9ebe6;font:700 15px/1.5 Arial,sans-serif;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
